@@ -6,7 +6,7 @@ import {
 } from '@nestjs/common';
 import { Observable } from 'rxjs';
 import { map } from 'rxjs/operators';
-import { ShowDTO } from 'src/Dto/show.dto';
+import { ShowDTO } from '../Dto/show.dto';
 import { plainToInstance } from 'class-transformer';
 
 @Injectable()

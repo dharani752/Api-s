@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { EmployeEntity } from 'src/Entity/Employe_entity';
+import { EmployeEntity } from '../Entity/Employe_entity';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 @Injectable()
